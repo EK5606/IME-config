@@ -21,11 +21,4 @@ return merge(base, {
     key_text_size = 22,
   },
 
-  enter = key {
-    hilited_key_back_color = "enter",
-    key_text_color = "enter_text",
-    key_symbol_color = "enter_text",
-    hilited_key_text_color = "enter_text",
-    hilited_key_symbol_color = "enter_text",
-  },
 })
