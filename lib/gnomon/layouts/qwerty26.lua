@@ -82,7 +82,7 @@ return keyboard {
         }, swipe_up = "$", popup = { "O" } })),
         key(merge(S.base, key { click = "p", label_symbol = {
           { text = { ";" }, align = "right", valign = "top"}
-        }, swipe_up = ";", popup = { "P" } })),
+        }, swipe_up = ";", swipe_down = "Page_up", popup = { "P", "·", "§" } })),
       },
     },
 
@@ -92,32 +92,32 @@ return keyboard {
       keys = {
         key { spacer = true, width = 0.05 },
         key(merge(S.mantle, key { click = "a", label_symbol = {
-          { text = { "ic@select_all" }, align = "right", valign = "top" }
-        }, popup = { "A", "SelectAll" } })),
+          { text = { "!" }, align = "right", valign = "top" }
+        }, swipe_up = "!", swipe_down = "SelectAll", popup = { "A" } })),
         key(merge(S.mantle, key { click = "s", label_symbol = {
-          { text = { "×" }, align = "right", valign = "top" }
-        }, swipe_up = "×", popup = { "S" } })),
+          { text = { "*" }, align = "right", valign = "top" }
+        }, swipe_up = "*", popup = { "S" } })),
         key(merge(S.mantle, key { click = "d", label_symbol = {
-          { text = { "÷" }, align = "right", valign = "top" }
-        }, swipe_up = "÷", popup = { "D" } })),
-        key(merge(S.mantle, key { click = "f", label_symbol = {
-          { text = { "ic@page_first" }, align = "right", valign = "top" }
-        }, popup = { "F", "Page_Up" } })),
-        key(merge(S.mantle, key { click = "g", label_symbol = {
-          { text = { "ic@apps" }, align = "right", valign = "top" }
-        }, popup = { "G", "WindowMenu" } })),
-        key(merge(S.mantle, key { click = "h", label_symbol = {
-          { text = { "ic@page_last" }, align = "right", valign = "top" }
-        }, popup = { "H", "Page_Down" } })),
-        key(merge(S.mantle, key { click = "j", label_symbol = {
-          { text = { "\"" }, align = "right", valign = "top" }
-        }, swipe_up = "\"", popup = { "J" } })),
-        key(merge(S.mantle, key { click = "k", label_symbol = {
           { text = { "/" }, align = "right", valign = "top" }
-        }, swipe_up = "/", popup = { "K" } })),
+        }, swipe_up = "/", popup = { "D" } })),
+        key(merge(S.mantle, key { click = "f", label_symbol = {
+          { text = { "=" }, align = "right", valign = "top" }
+        }, swipe_up = "=", popup = { "F" } })),
+        key(merge(S.mantle, key { click = "g", label_symbol = {
+          { text = { ":" }, align = "right", valign = "top" }
+        }, swipe_up = ":", popup = { "G", "WindowMenu" } })),
+        key(merge(S.mantle, key { click = "h", label_symbol = {
+          { text = { "#" }, align = "right", valign = "top" }
+        }, swipe_up = "#", popup = { "H" } })),
+        key(merge(S.mantle, key { click = "j", label_symbol = {
+          { text = { "(" }, align = "right", valign = "top" }
+        }, swipe_up = "(", popup = { "J" } })),
+        key(merge(S.mantle, key { click = "k", label_symbol = {
+          { text = { ")" }, align = "right", valign = "top" }
+        }, swipe_up = ")", popup = { "K" } })),
         key(merge(S.mantle, key { click = "l", label_symbol = {
-          { text = { " ", ";" }, align = "right", valign = "top" }
-        }, swipe_up = ";", popup = { "L", "·", "§" } })),
+          { text = { "@" }, align = "right", valign = "top" }
+       }, swipe_up = "@", popup = { "L" } })),
         key { spacer = true, width = 0.05 },
       },
     },
@@ -127,26 +127,26 @@ return keyboard {
       keys = {
         key(merge(S.shift, key { click = "Shift", double_click = "CapsLock", label_symbol = { { text = "ic@keyboard_caps" } }, width = 0.15 })),
         key(merge(S.crust, key { click = "z", label_symbol = {
-          { text = { "\\" }, align = "right", valign = "top" }
-        }, swipe_up = "\\", popup = { "Z" } })),
+          { text = { "~" }, align = "right", valign = "top" }
+        }, swipe_up = "~", popup = { "Z" } })),
         key(merge(S.crust, key { click = "x", label_symbol = {
-          { text = { "ic@content_cut" }, align = "right", valign = "top" }
-        }, popup = { "X", "Cut" } })),
+          { text = { "+" }, align = "right", valign = "top" }
+        }, swipe_up = "+", swipe_down = "Cut", popup = { "X" } })),
         key(merge(S.crust, key { click = "c", label_symbol = {
-          { text = { "ic@content_copy" }, align = "right", valign = "top" }
-        }, popup = { "C", "Copy" } })),
+          { text = { "[" }, align = "right", valign = "top" }
+        }, swipe_up = "[", swipe_down = "Copy", popup = { "C" } })),
         key(merge(S.crust, key { click = "v", label_symbol = {
-          { text = { "ic@content_paste" }, align = "right", valign = "top" }
-        }, popup = { "V", "Paste" }, swipe_down = "WindowClipboard" })),
+          { text = { "]" }, align = "right", valign = "top" }
+        }, swipe_up = "]", swipe_down = "Paste", popup = { "V", "WindowClipboard"} })),
         key(merge(S.crust, key { click = "b", label_symbol = {
-          { text = { "ic@magnify" }, align = "right", valign = "top" }
-        }, popup = { "B", "ZiTools", "BaiduSearch" } })),
+          { text = { "&" }, align = "right", valign = "top" }
+        }, swipe_up = "&", popup = { "B", "ZiTools" } })),
         key(merge(S.crust, key { click = "n", label_symbol = {
-          { text = { "<" }, align = "right", valign = "top" }
-        }, swipe_up = "<", popup = { "N" } })),
+          { text = { "%" }, align = "right", valign = "top" }
+        }, swipe_up = "%", swipe_down = "Page_Down", popup = { "N" } })),
         key(merge(S.crust, key { click = "m", label_symbol = {
-          { text = { ">" }, align = "right", valign = "top" }
-        }, swipe_up = ">", popup = { "M" } })),
+          { text = { "_" }, align = "right", valign = "top" }
+        }, swipe_up = "_", popup = { "M" } })),
         key(merge(S.backspace, key { click = "BackSpace", swipe_down = "Escape", width = 0.15 })),
       },
     },
@@ -173,8 +173,8 @@ return keyboard {
         key(merge(S.punct, key {
           label = { { text = "，" } },
           click = ",",
-          label_symbol = { { text = "[" } },
-          swipe_up = "[",
+          label_symbol = { { text = "\"" } },
+          swipe_up = "\"",
           hint = { { text = "ic@list_box_outline" } },
           swipe_down = "SchemeList",
           key_text_offset_y = -5,
@@ -189,8 +189,8 @@ return keyboard {
         key(merge(S.punct, key {
           label = { { text = "。" } },
           click = ".",
-          label_symbol = { { text = "]" } },
-          swipe_up = "]",
+          label_symbol = { { text = "?" } },
+          swipe_up = "?",
           hint = { { text = "ic@lightbulb_outline" } },
           swipe_down = "HideSymbols",
           swipe_left = "HintSwitch",

@@ -42,8 +42,8 @@ local theme = theme {
     candidate_corner_radius = 0,
     comment_height = 0,                     -- 不占位显示注释
     comment_vertical_bias = 0.0,
-    comment_position = "OVERLAY",           -- 注释叠在候选上（占 0 高度）
-    candidate_label = false,                -- 候选不显示序号（Gboard 没有 12345）
+    comment_position = "OVERLAY",           -- 注释叠在候选上
+    candidate_label = true,                 -- 候选序号显示
 
     -- 按键气泡 / 长按弹窗
     popup_bottom_margin = 68,
