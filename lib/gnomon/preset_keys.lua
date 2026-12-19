@@ -3,8 +3,10 @@
 local pk = {
   -- 功能键
   Escape             = { label = "ic@keyboard_esc", send = "Escape" },
-  -- 编辑区快捷操作 待实现
-  -- ClearAll   = { label = "清空", popup_label = "清空", text = "BambooClear" }, -- 苍竹：光标前后全删
+  -- 编辑区快捷操作
+  -- 注意：这是“全选 + 退格”的近似方案，需要开启 LyraIME 设置里的 Ctrl+A 全选 hook；
+  -- 且全选是异步的，可能偶尔失效。稳定清空需要 app 侧提供 ClearAll 动作。
+  ClearAll           = { label = "清空", popup_label = "清空", actions = { "SelectAll", "BackSpace" } },
   -- 删到行首 / 删一个词：同样交给苍竹（BambooDeleteLine / BambooDeleteWord），
   -- DeleteLine = { text = "BambooDeleteLine" },                                                -- 苍竹：删到行首
   -- WordDelete = { text = "BambooDeleteWord" },                                                 -- 苍竹：删除光标前的一个词
@@ -14,7 +16,7 @@ local pk = {
   Page_Up            = { label = "ic@page_first", send = "Page_Up" },
   Page_Down          = { label = "ic@page_last", send = "Page_Down" },
   Delete             = { label = "ic@delete_forever", send = "Delete" },
-  BackSpace          = { label = "ic@backspace_outline", repeatable = true, send = "BackSpace" },
+  BackSpace          = { label = "ic@backspace_outline", repeatable = true, slide_delete = true, send = "BackSpace" },
   Tab                = { label = "ic@keyboard_tab", repeatable = true, send = "Tab" },
   Enter              = { label = "ic@keyboard_return", send = "Return" },
   Shift              = { label = "ic@apple_keyboard_shift", functional = true, send = "Shift_L", shift_lock = "long" },

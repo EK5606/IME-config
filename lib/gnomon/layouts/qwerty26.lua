@@ -147,7 +147,7 @@ return keyboard {
         key(merge(S.crust, key { click = "m", label_symbol = {
           { text = { "_" }, align = "right", valign = "top" }
         }, swipe_up = "_", popup = { "M" } })),
-        key(merge(S.backspace, key { click = "BackSpace", swipe_down = "Escape", width = 0.15 })),
+        key(merge(S.backspace, key { click = "BackSpace", swipe_up = "ClearAll", swipe_down = "Escape", width = 0.15 })),
       },
     },
 
