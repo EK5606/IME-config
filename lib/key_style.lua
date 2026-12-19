@@ -36,15 +36,15 @@ ST.off_key = key {
 -- 统一控制按键主文字、底部hint助记提示的上下位置
 ST.hint_offset = key {
   key_text_offset_y = -4,  -- 按键主文字纵向偏移，-4：向上偏移4px
-  key_hint_offset_y = 1    -- 底部hint助记提示纵向偏移，1：向下偏移1px
+  -- key_hint_offset_y = 4    -- 底部hint助记提示纵向偏移，1：向下偏移1px
 }
 
 -- 模板：number 数字行按键模板，继承off_key基础颜色
 ST.number = key(merge(ST.off_key, {
   key_text_size = 19,         -- 数字主文字字号19
   symbol_text_size = 8,       -- 右上角上档小符号字号9
-  key_symbol_offset_x = 2,    -- 上档符号向右偏移
-  key_symbol_offset_y = -2    -- 上档符号向上偏移
+  key_symbol_offset_x = 0,    -- 上档符号向右偏移
+  key_symbol_offset_y = 4     -- 数字符号贴底（配合 valign = "bottom"）
 }))
 
 -- 模板：settings 设置大图标按键模板

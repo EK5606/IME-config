@@ -19,15 +19,33 @@ return keyboard {
         key(merge(S.number, key { click = "1", label_symbol = {
           { text = { "①" }, align = "right", valign = "bottom" }
         }, swipe_down = "①" })),
-        key(merge(S.number, key { click = "2", label_symbol = { { text = { " ", "@" }, align = "justify" } }, swipe_up = "@" })),
-        key(merge(S.number, key { click = "3", label_symbol = { { text = { " ", "#" }, align = "justify" } }, swipe_up = "#" })),
-        key(merge(S.number, key { click = "4", label_symbol = { { text = { " ", "$" }, align = "justify" } }, swipe_up = "$" })),
-        key(merge(S.number, key { click = "5", label_symbol = { { text = { " ", "%" }, align = "justify" } }, swipe_up = "%" })),
-        key(merge(S.number, key { click = "6", label_symbol = { { text = { " ", "^" }, align = "justify" } }, swipe_up = "^" })),
-        key(merge(S.number, key { click = "7", label_symbol = { { text = { " ", "&" }, align = "justify" } }, swipe_up = "&" })),
-        key(merge(S.number, key { click = "8", label_symbol = { { text = { " ", "*" }, align = "justify" } }, swipe_up = "*" })),
-        key(merge(S.number, key { click = "9", label_symbol = { { text = { " ", "(" }, align = "justify" } }, swipe_up = "(" })),
-        key(merge(S.number, key { click = "0", label_symbol = { { text = { " ", ")" }, align = "justify" } }, swipe_up = ")" })),
+        key(merge(S.number, key { click = "2", label_symbol = {
+          { text = { "②" }, align = "right", valign = "bottom" }
+        }, swipe_down = "②" })),
+        key(merge(S.number, key { click = "3", label_symbol = {
+          { text = { "③" }, align = "right", valign = "bottom" }
+        }, swipe_down = "③" })),
+        key(merge(S.number, key { click = "4", label_symbol = {
+          { text = { "④" }, align = "right", valign = "bottom" }
+        }, swipe_down = "④" })),
+        key(merge(S.number, key { click = "5", label_symbol = {
+          { text = { "⑤" }, align = "right", valign = "bottom" }
+        }, swipe_down = "⑤" })),
+        key(merge(S.number, key { click = "6", label_symbol = {
+          { text = { "⑥" }, align = "right", valign = "bottom" }
+        }, swipe_down = "⑥" })),
+        key(merge(S.number, key { click = "7", label_symbol = {
+          { text = { "⑦" }, align = "right", valign = "bottom" }
+        }, swipe_down = "⑦" })),
+        key(merge(S.number, key { click = "8", label_symbol = {
+          { text = { "⑧" }, align = "right", valign = "bottom" }
+        }, swipe_down = "⑧" })),
+        key(merge(S.number, key { click = "9", label_symbol = {
+          { text = { "⑨" }, align = "right", valign = "bottom" }
+        }, swipe_down = "⑨" })),
+        key(merge(S.number, key { click = "0", label_symbol = {
+          { text = { "⓪" }, align = "right", valign = "bottom" }
+        }, swipe_down = "⓪" })),
       },
     },
 

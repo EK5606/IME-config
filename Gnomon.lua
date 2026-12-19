@@ -9,19 +9,7 @@ local font_combo = {
 
 local C = safe_require("gnomon.colors.gnomon")
 local METRICS = safe_require("metrics")
-
--- 当前主题的几何定义；metrics 用同一份，style 也直接引用
-local GEO = {
-  columns = 10,
-  letter_rows = 3,
-  horizontal_gap = 4,
-  vertical_gap = 6,
-  keyboard_padding = 3,
-  keyboard_padding_top = 4,
-  letter_ratio = 4 / 3,
-}
-
-local m = METRICS.use({ model = METRICS.DEFAULT_MODEL, geometry = GEO })
+local m = METRICS.use({ model = METRICS.DEFAULT_MODEL })
 
 local theme = theme {
   name = "Gnomon",
@@ -31,14 +19,14 @@ local theme = theme {
   style = style {
     keyboard_height = m.keyboard_height,    -- 由 metrics 按普通字母键高度锚定
     keyboard_height_land = 158,             -- 横屏键盘高度
-    horizontal_gap = GEO.horizontal_gap,    -- 键间横向间距
-    vertical_gap = GEO.vertical_gap,        -- 行间纵向间距
+    horizontal_gap = m.horizontal_gap,    -- 键间横向间距
+    vertical_gap = m.vertical_gap,        -- 行间纵向间距
     round_corner = 10,                      -- 按键圆角：Gboard 的大圆角
     key_border = 0,                         -- 不画按键描边，靠底色区分
     key_shadow_radius = 0.0,                -- 无阴影：Material 3 是纯平面
     key_shadow_direction = { "down" },      -- 半径 0 时无效果，保留以便你要阴影时改半径
-    keyboard_padding = GEO.keyboard_padding,       -- 键盘左右内边距
-    keyboard_padding_top = GEO.keyboard_padding_top, -- 顶部内边距（键盘与候选栏之间）
+    keyboard_padding = m.keyboard_padding,       -- 键盘左右内边距
+    keyboard_padding_top = m.keyboard_padding_top, -- 顶部内边距（键盘与候选栏之间）
     keyboard_padding_bottom = 10,           -- 底部内边距（留给手势条）
     keyboard_padding_land = 40,             -- 横屏左右内边距
     keyboard_padding_land_bottom = 0,
