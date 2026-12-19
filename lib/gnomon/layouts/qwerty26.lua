@@ -16,7 +16,9 @@ return keyboard {
     row {
       height = m.rows.number,
       keys = {
-        key(merge(S.number, key { click = "1", label_symbol = { { text = { " ", "!" }, align = "justify" } }, swipe_up = "!" })),
+        key(merge(S.number, key { click = "1", label_symbol = {
+          { text = { "①" }, align = "right", valign = "bottom" }
+        }, swipe_down = "①" })),
         key(merge(S.number, key { click = "2", label_symbol = { { text = { " ", "@" }, align = "justify" } }, swipe_up = "@" })),
         key(merge(S.number, key { click = "3", label_symbol = { { text = { " ", "#" }, align = "justify" } }, swipe_up = "#" })),
         key(merge(S.number, key { click = "4", label_symbol = { { text = { " ", "$" }, align = "justify" } }, swipe_up = "$" })),

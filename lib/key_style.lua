@@ -43,7 +43,8 @@ ST.hint_offset = key {
 ST.number = key(merge(ST.off_key, {
   key_text_size = 19,         -- 数字主文字字号19
   symbol_text_size = 8,       -- 右上角上档小符号字号9
-  key_symbol_offset_x = 2     -- 上档符号向右偏移2px
+  key_symbol_offset_x = 2,    -- 上档符号向右偏移
+  key_symbol_offset_y = -2    -- 上档符号向上偏移
 }))
 
 -- 模板：settings 设置大图标按键模板
@@ -72,8 +73,10 @@ ST.base = key {
   key_long_text_size = 10,             -- 长标签按键字号
   symbol_text_size = 8,               -- 符号（上符）字号
   key_back_color = "letter_row_1_bg",             -- 常态背景，读取配色base色
-  key_border_color = "letter_key_border",       -- 边框颜色 
-  hilited_key_back_color = "pressed_bg"  -- 按下高亮背景 
+  key_border_color = "letter_key_border",       -- 边框颜色
+  hilited_key_back_color = "pressed_bg",  -- 按下高亮背景
+  key_symbol_offset_x = 2,                -- 上档符号往右
+  key_symbol_offset_y = -2                -- 上档符号往上
 }
 
 -- 模板：mantle 字母行M模板（45键第三行 a‑l）
@@ -84,8 +87,10 @@ ST.mantle = key {
   key_long_text_size = 10,             -- 长标签按键字号
   symbol_text_size = 8,               -- 符号（上符）字号
   key_back_color = "letter_row_2_bg",             -- 常态背景，读取配色base色
-  key_border_color = "letter_key_border",       -- 边框颜色 
-  hilited_key_back_color = "pressed_bg"  -- 按下高亮背景 
+  key_border_color = "letter_key_border",       -- 边框颜色
+  hilited_key_back_color = "pressed_bg",  -- 按下高亮背景
+  key_symbol_offset_x = 2,                -- 上档符号往右
+  key_symbol_offset_y = -2                -- 上档符号往上
 }
 
 -- 模板：crust 字母行C模板（45键第四行 z‑m）
@@ -96,8 +101,10 @@ ST.crust = key {
   key_long_text_size = 10,             -- 长标签按键字号
   symbol_text_size = 8,               -- 符号（上符）字号
   key_back_color = "letter_row_3_bg",             -- 常态背景，读取配色base色
-  key_border_color = "letter_key_border",       -- 边框颜色 
-  hilited_key_back_color = "pressed_bg"  -- 按下高亮背景 
+  key_border_color = "letter_key_border",       -- 边框颜色
+  hilited_key_back_color = "pressed_bg",  -- 按下高亮背景
+  key_symbol_offset_x = 2,                -- 上档符号往右
+  key_symbol_offset_y = -2                -- 上档符号往上
 }
 
 -- 模板：shift 大小写切换按键模板，继承func功能键模板
