@@ -1,0 +1,8 @@
+# Rime 生成的构建产物与数据库
+build/
+*.userdb/
+*.userdb
+sync/
+user.yaml
+installation.yaml
+*.log
