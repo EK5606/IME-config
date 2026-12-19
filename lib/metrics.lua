@@ -22,7 +22,7 @@ local GEOMETRY = {
 }
 
 -- 这里唯一值得作为可调参数暴露的就是字母键长宽比
-M.LETTER_RATIO = 3 / 2 -- 高 : 宽
+M.LETTER_RATIO = 7 / 5 -- 高 : 宽
 
 -- 输入：
 --   model        机型名，查 DEVICES
